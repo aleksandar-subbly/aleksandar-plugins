@@ -1,0 +1,15 @@
+{
+  "$schema": "./schemas/marketplace.schema.json",
+  "slug": "aleksandar-plugins",
+  "version": "0.1.0",
+  "plugins": [
+    {
+      "slug": "web3forms",
+      "published": false,
+      "source": {
+        "type": "local",
+        "path": "plugins/web3forms"
+      }
+    }
+  ]
+}

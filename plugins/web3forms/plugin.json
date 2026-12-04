@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "web3forms",
+  "description": "Send your store's contact form submissions to your inbox through Web3Forms. Setup finds your contact form and wires it up, or adds one to your contact page.",
+  "keywords": ["forms", "contact form", "email", "web3forms"],
+  "extensions": {
+    "co.subbly.builder": {
+      "displayName": "Web3Forms",
+      "setup": true,
+      "fields": [
+        {
+          "key": "ACCESS_KEY",
+          "label": "Access key",
+          "description": "Create one for free at web3forms.com with the email address that should receive submissions. You can change it later in the plugin settings.",
+          "type": "text",
+          "required": true,
+          "public": true,
+          "pattern": "[0-9A-Fa-f]{8}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{4}-[0-9A-Fa-f]{12}"
+        }
+      ]
+    }
+  }
+}
