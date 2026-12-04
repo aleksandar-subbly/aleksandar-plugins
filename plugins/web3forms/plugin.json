@@ -6,6 +6,7 @@
   "extensions": {
     "co.subbly.builder": {
       "displayName": "Web3Forms",
+      "image": "cover.webp",
       "setup": true,
       "fields": [
         {
